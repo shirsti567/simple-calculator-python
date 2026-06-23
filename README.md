@@ -1,2 +1,14 @@
-# simple-calculator-python
-A simple calculator built in Python using functions and user input.
+# Simple Calculator
+
+A basic calculator built using Python.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## Technologies Used
+- Python
+
+Created by Shirsti Biswas
